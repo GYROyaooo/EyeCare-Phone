@@ -11,16 +11,17 @@ A digital eye-health companion for Android. EyeCare helps users assess their dig
 - **Accounts**: register, log in, and manage multiple user accounts
 - **Localization**: multi-language support
 
+
 ## Screenshots
 
-<!--
-Drop screenshots into `screenshots/` and uncomment (or add) the lines below:
+| Today | Report |
+| :---: | :---: |
+| ![Today](screenshots/p1.jpg) | ![Report](screenshots/p2.jpg) |
 
-![Today](screenshots/today.png)
-![Report](screenshots/report.png)
-![Assessment](screenshots/assessment.png)
-![Rewards](screenshots/rewards.png)
--->
+| Assessment | Rewards |
+| :---: | :---: |
+| ![Assessment](screenshots/p3.jpg) | ![Rewards](screenshots/p4.jpg) |
+
 
 ## Tech
 
