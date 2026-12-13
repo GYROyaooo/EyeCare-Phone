@@ -1,8 +1,8 @@
 # Keep Room entities
--keep class com.example.eyecare.data.db.** { *; }
+-keep class com.gyroyaooo.eyecare.data.db.** { *; }
 
 # Keep data models used with serialization
--keep class com.example.eyecare.data.** { *; }
+-keep class com.gyroyaooo.eyecare.data.** { *; }
 
 # Remove debug logging in release
 -assumenosideeffects class android.util.Log {
@@ -23,7 +23,7 @@
 }
 
 # Remove debug entitlement source from release builds
--keep class com.example.eyecare.data.db.EntitlementEntity { *; }
--keepclassmembers class com.example.eyecare.data.db.EntitlementEntity {
+-keep class com.gyroyaooo.eyecare.data.db.EntitlementEntity { *; }
+-keepclassmembers class com.gyroyaooo.eyecare.data.db.EntitlementEntity {
     !transient <fields>;
 }
