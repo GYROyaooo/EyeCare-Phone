@@ -11,11 +11,34 @@ A digital eye-health companion for Android. EyeCare helps users assess their dig
 - **Accounts**: register, log in, and manage multiple user accounts
 - **Localization**: multi-language support
 
+## Screenshots
+
+<!--
+Drop screenshots into `screenshots/` and uncomment (or add) the lines below:
+
+![Today](screenshots/today.png)
+![Report](screenshots/report.png)
+![Assessment](screenshots/assessment.png)
+![Rewards](screenshots/rewards.png)
+-->
+
 ## Tech
 
 - Kotlin + Jetpack Compose
 - Room (local database, with migrations)
 - Gradle (Kotlin DSL)
+
+## Getting started
+
+1. Open the project in Android Studio (or IntelliJ IDEA with the Android plugin).
+2. Configure `JAVA_HOME` and the Android SDK.
+3. Sync Gradle, then run the `app` configuration on an emulator or device.
+
+Or build from the command line:
+
+```powershell
+.\gradlew.bat assembleDebug
+```
 
 ## Build requirements
 
