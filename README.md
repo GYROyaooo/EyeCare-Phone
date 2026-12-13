@@ -1,14 +1,29 @@
-# EyeCare Final Submission Source
+# EyeCare
 
-This repaired source tree contains the final code pass attempted on 2026-07-26.
+A digital eye-health companion for Android. EyeCare helps users assess their digital eye-habit risk, follow a personalized eye-care plan, and stay on top of screen time — with rest timers, usage reports, and a points/rewards system.
 
-Build requirements:
+## Features
+
+- **Eye-habit assessment** and a personalized eye-care plan
+- **Rest timers** with break reminders and notifications
+- **Screen-time tracking** and usage reports (daily / weekly / monthly / yearly, with charts and a calendar heatmap)
+- **Points & rewards**: earn points and redeem virtual rewards, with premium membership / subscription
+- **Accounts**: register, log in, and manage multiple user accounts
+- **Localization**: multi-language support
+
+## Tech
+
+- Kotlin + Jetpack Compose
+- Room (local database, with migrations)
+- Gradle (Kotlin DSL)
+
+## Build requirements
 
 - JDK installed and `JAVA_HOME` configured.
 - Android SDK and build-tools available.
 - A legitimate local release keystore configured outside the source tree through `keystore.properties` or equivalent local Gradle/user properties.
 
-Required verification commands:
+## Verification
 
 ```powershell
 .\gradlew.bat clean
