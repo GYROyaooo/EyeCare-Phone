@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <exclude domain="sharedpref" path="eyecare_users.xml" />
+    <exclude domain="sharedpref" path="eyecare_prefs_.xml" />
+    <exclude domain="database" path="eyecare_db" />
+</full-backup-content>
